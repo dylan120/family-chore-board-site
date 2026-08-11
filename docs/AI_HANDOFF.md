@@ -9,6 +9,7 @@
 - 复用组件：纯 HTML 语义结构与站内统一 CSS；未引入框架、第三方脚本、Cookie、分析 SDK 或远程字体。
 - 新增样式 token：仅站内 CSS 变量 `--ink`、`--muted`、`--paper`、`--surface`、`--accent`、`--accent-strong`、`--line`，不影响 App 设计系统。
 - 隐私边界：当前页面按 CloudKit、StoreKit、通知、Keychain、UserDefaults 和系统照片选择器事实说明；完成凭证照片不作为当前可用功能描述。
-- 发布计划：远端固定为 `https://github.com/dylan120/family-chore-board-site`，可见性 Public；合并到 `main` 后启用 GitHub Pages，并匿名验证三条 HTTPS URL。
-- 未覆盖风险：尚未创建远端、PR、Pages；公开 URL 尚不可用于 App Store Connect。视觉仍需在真实移动端和桌面端浏览器人工复核。
-
+- 发布结果：Public 远端为 `https://github.com/dylan120/family-chore-board-site`；PR #1 已合并，合并提交为 `f49048fc496ba09f1bb2ac58d4d787f55bc725ce`；GitHub Pages 从 `main` 仓库根目录发布并强制 HTTPS。
+- 公开 URL：`https://dylan120.github.io/family-chore-board-site/`、`https://dylan120.github.io/family-chore-board-site/privacy/`、`https://dylan120.github.io/family-chore-board-site/support/`。
+- 验证：三条公开 URL 匿名请求均返回 HTTP 200 与 `text/html; charset=utf-8`；本地三条路由同样返回 200；HTML 标题/H1、联系人、版权、相对链接、占位符、敏感信息与 `git diff --check` 均已核验。
+- 未覆盖风险：视觉仍需在更多真实移动端和桌面端浏览器人工复核；GitHub Pages 可用性依赖 GitHub 托管服务。
