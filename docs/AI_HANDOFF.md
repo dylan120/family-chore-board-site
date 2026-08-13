@@ -3,7 +3,7 @@
 ## 2026-08-13：Family Pro 改为月度订阅
 
 - 官网已随 App 商业模式从一次性买断调整为自动续期月度订阅：主页说明订阅定位但不硬编码 storefront 价格，隐私页说明 StoreKit 到期/撤销校验与旧 lifetime 兼容，支持页补充恢复、管理和取消路径。
-- 页面继续复用既有三页静态结构、CSS token 和 GitHub Pages 子路径，没有新增样式 token、脚本、Cookie、分析或远程服务。本分支为 `feature/monthly-subscription-site`；需通过 PR 合并并等待 Pages 部署后再把公开页面视为已同步。
+- 页面继续复用既有三页静态结构、CSS token 和 GitHub Pages 子路径，没有新增样式 token、脚本、Cookie、分析或远程服务。PR #3 已合并，merge SHA 为 `692cc7f2b57952c821ea0e01b6e0b2df28f1ef23`，Pages run `31696914344` 成功；三条正式 URL 均匿名 HTTP 200 且已核对新订阅内容。
 
 ## 2026-08-11：App Store 支持官网初建
 
